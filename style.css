@@ -11,7 +11,8 @@ body {
 }
 
 h1 {
-    font-size: 4rem;
+    font-size: clamp(2.8rem, 9vw, 4rem);
+    white-space: nowrap;
     color: #d63384;
     margin-bottom: 20px;
 }
