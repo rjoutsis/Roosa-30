@@ -1,1 +1,51 @@
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: linear-gradient(to bottom, #fff7fb, #ffeef7);
+    color: #333;
+    text-align: center;
+}
 
+.hero {
+    padding: 80px 20px;
+}
+
+h1 {
+    font-size: 4rem;
+    color: #d63384;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.3rem;
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+button {
+    margin-top: 35px;
+    padding: 16px 36px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(45deg, #ff69b4, #ffb6c1);
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(255,105,180,0.35);
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+section {
+    background: white;
+    margin: 40px auto;
+    padding: 30px;
+    width: 90%;
+    max-width: 800px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
