@@ -25,6 +25,28 @@
 <p id="countdown"></p>
     <button>RSVP 🥂</button>
 </div>
+<script>
+const partyDate = new Date("2026-09-12T16:00:00");
 
+function updateCountdown() {
+  const now = new Date();
+  const diff = partyDate - now;
+
+  if (diff <= 0) {
+    document.getElementById("countdown").innerHTML = "🎉 Tänään juhlitaan! 🎉";
+    return;
+  }
+
+  const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+  const minutes = Math.floor((diff / (1000 * 60)) % 60);
+
+  document.getElementById("countdown").innerHTML =
+    `${days} päivää ${hours} tuntia ${minutes} minuuttia`;
+}
+
+updateCountdown();
+setInterval(updateCountdown, 60000);
+</script>
 </body>
 </html>
